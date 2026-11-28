@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Comissão de Justiça e Redação",
+    "descricao": "Analisa a legalidade e a redação dos projetos apresentados.",
+    "presidente": "Maria Silva"
+  },
+  {
+    "nome": "Comissão de Finanças",
+    "descricao": "Analisa assuntos relacionados ao orçamento e às despesas públicas.",
+    "presidente": "João Santos"
+  },
+  {
+    "nome": "Comissão de Educação",
+    "descricao": "Acompanha projetos relacionados à educação e à cultura.",
+    "presidente": "Ana Oliveira"
+  },
+  {
+    "nome": "Comissão de Saúde",
+    "descricao": "Debate propostas relacionadas à saúde pública do município.",
+    "presidente": "Pedro Costa"
+  }
+]

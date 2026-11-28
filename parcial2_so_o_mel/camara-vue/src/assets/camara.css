@@ -1,0 +1,1062 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 100px;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #0d1321;
+}
+
+.logo h1 {
+  font-size: 24px;
+  color: white;
+}
+
+.logo p {
+  font-size: 14px;
+  color: #eeeada;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  color: #718baa;
+}
+
+/* MAIN */
+main {
+  min-height: 80vh;
+}
+
+/* SEÇÃO NOTÍCIAS */
+.noticias {
+  padding: 60px 50px;
+  background-color: #eeeada;
+}
+
+.noticias h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0d1321;
+}
+
+.noticia-principal {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.noticia-principal h3 {
+  font-size: 28px;
+  color: #1d304a;
+  margin-bottom: 15px;
+}
+
+.noticia-principal p {
+  font-size: 16px;
+  color: #222222;
+  margin-bottom: 20px;
+}
+
+.noticia-principal a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #1d304a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.noticia-principal a:hover {
+  background-color: #2b4d68;
+}
+
+/*SEÇÃO SLIDER */
+.slider {
+  margin: 0 auto;
+  width: 600px;
+  /* height: 400px; */
+  overflow: hidden;
+  border-radius: 30px 0px 30px 0;
+}
+.slides {
+  width: 400%;
+  /* height: 400px; */
+  display: flex;
+}
+.slides input {
+  display: none;
+}
+.slide {
+  width: 25%;
+  position: relative;
+  transition: 1s ease;
+  cursor: pointer;
+}
+.slide img {
+  /* width: 400px; */
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Preenche a div sem achatar a imagem */
+  transition: transform 0.3s ease; /* Cria a animação suave */
+}
+.slide img:hover {
+  transform: scale(1.2);
+}
+.slide img:hover ~ .texto {
+  transition: 1s;
+  background-color: #053172;
+}
+.slide .texto:hover {
+  transition: 1s;
+  background-color: #053172;
+}
+/*não funcionando*/
+/* .slide .texto:hover ~ img{
+    transform: scale(1.2);
+} */
+.slide .texto {
+  background-color: #000000;
+  opacity: 0.8; /* Aumentei um pouco a opacidade para o texto ficar mais legível */
+  color: #fff;
+  position: absolute;
+  top: 0;
+  padding: 20px;
+  cursor: pointer;
+  width: 100%;
+  height: auto; /* Mudei de 25% para auto para acomodar o botão */
+  max-height: 100%;
+  overflow-y: auto;
+}
+.texto h2 {
+  text-align: left;
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 1.1rem;
+}
+.texto p {
+  font-size: 0.8rem;
+}
+.navigation-manual {
+  position: absolute;
+  width: 600px;
+  margin-top: -40px;
+  display: flex;
+  justify-content: center;
+}
+.manual-btn {
+  border: 2px solid #fff;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 1s ease;
+}
+.manual-btn:not(:last-child) {
+  margin-right: 15px;
+}
+.manual-btn:hover {
+  background-color: #fff;
+}
+
+#radio1:checked ~ .first {
+  margin-left: 0;
+}
+#radio2:checked ~ .first {
+  margin-left: -25%;
+}
+#radio3:checked ~ .first {
+  margin-left: -50%;
+}
+#radio4:checked ~ .first {
+  margin-left: -75%;
+}
+
+.noticias button {
+  background-color: #053172;
+  color: #fff;
+  display: block;
+  margin: 15px auto 0 auto;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.1s;
+}
+.noticias button:hover {
+  background-color: #0d5bcf;
+}
+.noticias button:active {
+  transform: translateY(1px); /* Dá a sensação física de botão pressionado */
+}
+
+/* SEÇÃO ACESSO RÁPIDO */
+.acesso-rapido {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.acesso-rapido h2 {
+  color: #0d1321;
+  margin-bottom: 30px;
+}
+
+.acesso-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.acesso-card {
+  width: 100%;
+  max-width: 350px;
+  padding: 25px;
+  background-color: #1d304a;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.acesso-card:hover {
+  background-color: #2b4d68;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.acesso-card h3 {
+  margin-bottom: 10px;
+}
+
+.acesso-card p {
+  font-size: 14px;
+}
+
+/* SEÇÃO VEREADORES */
+.vereadores {
+  padding: 60px 50px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.vereadores h2 {
+  color: #0d1321;
+  margin-bottom: 30px;
+}
+
+.vereadores-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vereador-card {
+  width: 250px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  margin: 0 auto;
+}
+
+.vereador-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.foto-vereador {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: #718baa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.vereador-card h3 {
+  color: #1d304a;
+  margin-bottom: 10px;
+}
+
+.vereador-card p {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.vereador-card a {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #1d304a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.vereador-card a:hover {
+  background-color: #2b4d68;
+}
+
+/* SEÇÃO PERFIL DO VEREADOR */
+.perfil-vereador {
+  padding: 60px 50px;
+  background-color: #eeeada;
+}
+
+.perfil-vereador h2 {
+  text-align: center;
+  color: #0d1321;
+  margin-bottom: 30px;
+}
+
+.perfil-conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.perfil-foto {
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #718baa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.perfil-informacoes {
+  text-align: left;
+}
+
+.perfil-informacoes h3 {
+  color: #1d304a;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.perfil-informacoes p {
+  margin-bottom: 10px;
+  color: #222222;
+}
+
+.perfil-informacoes h4 {
+  color: #1d304a;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* PÁGINAS INTERNAS */
+.pagina-interna {
+  padding: 60px 50px;
+  background-color: #eeeada;
+  min-height: 600px;
+}
+
+.pagina-interna h2 {
+  text-align: center;
+  color: #0d1321;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.descricao-pagina {
+  text-align: center;
+  color: #222222;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+/* TABELAS */
+.tabela-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.tabela-eventos {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabela-eventos thead {
+  background-color: #1d304a;
+  color: white;
+}
+
+.tabela-eventos th {
+  padding: 15px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.tabela-eventos td {
+  padding: 15px;
+  border-bottom: 1px solid #dddddd;
+  color: #222222;
+}
+
+.tabela-eventos tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.tabela-eventos a {
+  color: #1d304a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tabela-eventos a:hover {
+  color: #2b4d68;
+}
+
+/* COMISSÕES */
+.comissoes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.comissao-card {
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.comissao-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.comissao-card h3 {
+  color: #1d304a;
+  margin-bottom: 15px;
+}
+
+.comissao-card p {
+  color: #222222;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* TEXTO BOX - REGIMENTO */
+.texto-box {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.texto-box h3 {
+  color: #1d304a;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+.texto-box h3:first-child {
+  margin-top: 0;
+}
+
+.texto-box p {
+  color: #222222;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.texto-box ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.texto-box li {
+  color: #222222;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.botao-pagina {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #1d304a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.botao-pagina:hover {
+  background-color: #2b4d68;
+}
+
+/* OUVIDORIA */
+.ouvidoria {
+  padding: 60px 50px;
+  background-color: #eeeada;
+  min-height: 600px;
+}
+
+.ouvidoria h2 {
+  text-align: center;
+  color: #0d1321;
+  margin-bottom: 15px;
+}
+
+.descricao-ouvidoria {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+  color: #222222;
+  line-height: 1.6;
+}
+
+.ouvidoria-conteudo {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* FORMULÁRIO */
+.manifestacao {
+  flex: 2;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.manifestacao h3 {
+  color: #1d304a;
+  margin-bottom: 25px;
+}
+
+.manifestacao form {
+  display: flex;
+  flex-direction: column;
+}
+
+.manifestacao label {
+  margin-bottom: 6px;
+  color: #0d1321;
+  font-weight: bold;
+}
+
+.manifestacao input,
+.manifestacao select,
+.manifestacao textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.manifestacao textarea {
+  resize: vertical;
+}
+
+.manifestacao button {
+  padding: 12px 20px;
+  background-color: #1d304a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.manifestacao button:hover {
+  background-color: #2b4d68;
+}
+
+/* CANAIS DE ATENDIMENTO */
+.canais-atendimento {
+  flex: 1;
+}
+
+.canais-atendimento h3 {
+  color: #1d304a;
+  margin-bottom: 20px;
+}
+
+.atendimento-card {
+  padding: 20px;
+  margin-bottom: 15px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.atendimento-card h4 {
+  color: #1d304a;
+  margin-bottom: 8px;
+}
+
+.atendimento-card p {
+  color: #222222;
+  margin-bottom: 5px;
+}
+
+/* CONSULTA DE PROTOCOLO */
+.consulta-protocolo {
+  max-width: 1000px;
+  margin: 40px auto 0;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.consulta-protocolo h3 {
+  color: #1d304a;
+  margin-bottom: 10px;
+}
+
+.consulta-protocolo p {
+  margin-bottom: 20px;
+  color: #222222;
+}
+
+.consulta-protocolo form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.consulta-protocolo label {
+  display: none;
+}
+
+.consulta-protocolo input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+.consulta-protocolo button {
+  padding: 12px 25px;
+  background-color: #1d304a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.consulta-protocolo button:hover {
+  background-color: #2b4d68;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .vereadores-container,
+  .comissoes-container {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .perfil-informacoes {
+    text-align: left;
+  }
+
+  .ouvidoria-conteudo {
+    flex-direction: column;
+  }
+
+  .manifestacao,
+  .canais-atendimento {
+    flex: 1 !important;
+  }
+
+  .consulta-protocolo form {
+    flex-direction: column;
+  }
+
+  .consulta-protocolo input {
+    min-width: auto;
+  }
+}
+/* Definição das variáveis de cores (Modo Claro padrão) */
+:root {
+  --bg-body: #ffffff;
+  --bg-header: #0d1321;
+  --bg-main: #eeeada;
+  --bg-card: #ffffff;
+  --text-main: #222222;
+  --text-title: #1d304a;
+  --text-header: #ffffff;
+  --primary-color: #1d304a;
+  --hover-color: #2b4d68;
+  --border-color: #cccccc;
+}
+
+/* Definição das variáveis para o Modo Escuro */
+html[data-theme='dark'] {
+  --bg-body: #121212;
+  --bg-header: #1e1e1e;
+  --bg-main: #1a1a1a;
+  --bg-card: #242424;
+  --text-main: #e0e0e0;
+  --text-title: #ffffff;
+  --text-header: #ffffff;
+  --primary-color: #3b5998;
+  --hover-color: #4e6fa4;
+  --border-color: #444444;
+}
+
+/* Corrigido o asterisco do seletor universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 100px;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* FORÇA A INVERSÃO DE CORES EM TODOS OS TEXTOS E TÍTULOS NO MODO ESCURO */
+html[data-theme='dark'] h1,
+html[data-theme='dark'] h2,
+html[data-theme='dark'] h3,
+html[data-theme='dark'] h4,
+html[data-theme='dark'] p,
+html[data-theme='dark'] span,
+html[data-theme='dark'] a:not(header nav a),
+html[data-theme='dark'] label,
+html[data-theme='dark'] td,
+html[data-theme='dark'] th {
+  color: var(--text-main) !important;
+}
+
+/* Garante destaque específico para títulos no modo escuro */
+html[data-theme='dark'] h2,
+html[data-theme='dark'] h3,
+html[data-theme='dark'] .noticia-principal h3,
+html[data-theme='dark'] .vereador-card h3,
+html[data-theme='dark'] .perfil-informacoes h3,
+html[data-theme='dark'] .comissao-card h3,
+html[data-theme='dark'] .texto-box h3,
+html[data-theme='dark'] .manifestacao h3,
+html[data-theme='dark'] .consulta-protocolo h3 {
+  color: #ffffff !important;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: var(--bg-header);
+  transition: background-color 0.3s ease;
+}
+
+.logo h1 {
+  font-size: 24px;
+  color: var(--text-header);
+}
+
+.logo p {
+  font-size: 14px;
+  color: #eeeada;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-header);
+}
+
+nav a:hover {
+  color: #718baa;
+}
+
+/* SEÇÃO NOTÍCIAS E FUNDOS */
+.noticias,
+.perfil-vereador,
+.pagina-interna,
+.ouvidoria,
+.vereadores {
+  background-color: var(--bg-main);
+  transition: background-color 0.3s ease;
+}
+
+.noticia-principal,
+.vereador-card,
+.perfil-conteudo,
+.tabela-eventos,
+.comissao-card,
+.texto-box,
+.manifestacao,
+.atendimento-card,
+.consulta-protocolo {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Ajuste de inputs e formulários no modo escuro */
+html[data-theme='dark'] input,
+html[data-theme='dark'] select,
+html[data-theme='dark'] textarea {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid var(--border-color);
+}
+
+/* CORREÇÃO DO HOVER NAS TABELAS NO MODO ESCURO (Remove o clarão branco) */
+html[data-theme='dark'] .tabela-eventos tbody tr:hover {
+  background-color: #2a2a2a !important;
+}
+
+html[data-theme='dark'] .tabela-eventos tbody tr:hover td {
+  color: #ffffff !important;
+}
+
+#banner-cookies {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0b1d3a !important; /* Fundo azul escuro fixo e profissional */
+  color: #ffffff !important;
+  padding: 15px 30px;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  border-top: 1px solid #142d5c;
+}
+
+.cookie-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* p Forçar o texto do banner ficar sempre brranco, ignorando o dark mode geral */
+#banner-cookies .cookie-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #ffffff !important;
+  line-height: 1.4;
+}
+
+.btn-primario {
+  background-color: #ffffff; /* Botão branco p dar contraste com o fundo azul escuro */
+  color: #0b1d3a;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.btn-primario:hover {
+  background-color: #f0f0f0;
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+  .cookie-content {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+}
+
+
+/* Ajustes da página de perfil individual dos vereadores. */
+.voltar-inicio {
+  max-width: 900px;
+  margin: 24px auto 0;
+  text-align: center;
+}
+
+.voltar-inicio a {
+  color: #1d304a;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .perfil-vereador {
+    padding: 36px 18px;
+  }
+
+  .perfil-conteudo {
+    flex-direction: column;
+    gap: 24px;
+    padding: 22px;
+  }
+
+  .perfil-informacoes {
+    width: 100%;
+  }
+}
+
+
+/* Imagem da notícia carregada a partir de public/data/noticias.json. */
+.imagem-noticia {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+
+/* Controles do slider de notícias em Vue. */
+.news-slider { max-width: 900px; margin: 0 auto; }
+.news-slider .noticia-principal { overflow: hidden; padding: 0; }
+.news-slider-content { padding: 28px 36px 34px; }
+.news-counter { margin-bottom: 10px; color: #53657a; font-size: 0.9rem; }
+.news-slider .imagem-noticia { display: block; width: 100%; max-height: 360px; object-fit: cover; }
+.news-slider .btn-favorito { display: inline-block; margin: 8px 0 0; }
+.news-slider-controls { display: flex; justify-content: center; align-items: center; gap: 9px; margin: 18px auto 0; }
+.news-slider-controls button { min-width: 38px; padding: 8px 12px; border: 1px solid #1d304a; border-radius: 6px; color: #1d304a; background: transparent; cursor: pointer; }
+.news-slider-controls button[aria-current='true'] { color: #fff; background: #1d304a; }
+html[data-theme='dark'] .news-slider-controls button { color: #fff; border-color: #fff; }
+html[data-theme='dark'] .news-slider-controls button[aria-current='true'] { background: #2b4d68; }
+@media (max-width: 700px) { .news-slider-content { padding: 22px; } .news-slider .noticia-principal { padding: 0; } }
+
+/* Etapa 4: ajustes responsivos e integração com utilitários Bootstrap 5.
+   Mantemos os seletores originais para preservar o layout legado. */
+@media (max-width: 900px) {
+  body { padding-top: 155px; }
+  header.cabecalho-site { padding: 14px 20px; }
+  header.cabecalho-site nav { flex-wrap: wrap; gap: 10px; }
+  .noticias, .acesso-rapido, .vereadores { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 540px) {
+  body { padding-top: 205px; }
+  header.cabecalho-site { position: relative; }
+  body:has(header.cabecalho-site) { padding-top: 0; }
+  header.cabecalho-site nav a { font-size: 13px; }
+}
+.formulario-bootstrap .form-control,
+.formulario-bootstrap .form-select { max-width: 100%; }
+
+header.cabecalho-site {
+  position : sticky;
+  top : 0;
+}
+body:has(header.cabecalho-site) {
+  padding-top: 0;
+}
+
+.aviso-visita {
+  margin: 12px 0;
+  padding: 12px 16px;
+  color: var(--text-main);
+  background-color: var(--bg-card);
+  border: 1px solid #8884;
+  border-radius: 6px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.aviso-visita a {
+  text-decoration: underline;
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Sessão Ordinária",
+    "data": "28/09/2026",
+    "hora": "19:00",
+    "local": "Plenário da Câmara"
+  },
+  {
+    "nome": "Audiência Pública",
+    "data": "02/10/2026",
+    "hora": "09:00",
+    "local": "Plenário da Câmara"
+  },
+  {
+    "nome": "Reunião da Comissão de Educação",
+    "data": "05/10/2026",
+    "hora": "14:00",
+    "local": "Sala das Comissões"
+  },
+  {
+    "nome": "Sessão Extraordinária",
+    "data": "10/10/2026",
+    "hora": "18:00",
+    "local": "Plenário da Câmara"
+  }
+]

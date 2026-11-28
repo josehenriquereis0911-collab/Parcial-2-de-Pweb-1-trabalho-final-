@@ -1,0 +1,20 @@
+[
+  {
+    "id": "centro-historico",
+    "titulo": "Aprovado recurso para revitalização do Centro Histórico",
+    "resumo": "Projeto de Lei garante recapeamento e iluminação de LED nas vias centrais. Obras iniciam mês que vem para maior segurança.",
+    "imagem": "/source/centro-historico.webp"
+  },
+  {
+    "id": "cidade-limpa-demo",
+    "titulo": "Campanha de limpeza urbana (conteúdo demonstrativo)",
+    "resumo": "Notícia fictícia para testar a navegação, os favoritos e a rotação do slider.",
+    "imagem": "/source/cidade_limpa.jpg"
+  },
+  {
+    "id": "vacinacao-demo",
+    "titulo": "Campanha de vacinação (conteúdo demonstrativo)",
+    "resumo": "Exemplo acadêmico sem caráter de comunicado oficial.",
+    "imagem": "/source/vacinacao.jpg"
+  }
+]
